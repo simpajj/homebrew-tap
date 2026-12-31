@@ -2,7 +2,7 @@ class Fader < Formula
   desc "Composable developer orchestration: git worktrees + Rex + Pi + OpenRouter"
   homepage "https://github.com/simpajj/fader"
   url "https://github.com/simpajj/fader/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "REPLACE_WITH_TAG_TARBALL_SHA256"
+  sha256 "f12cbced6291e70e41c205e3591efa9597f023ac344bde359d0619434920a792"
   license "MIT"
 
   depends_on :macos
